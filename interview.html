@@ -1,0 +1,50 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#081424"><title>NDC Interview Practice | NDC Career Academy</title><link rel="stylesheet" href="./style.css"></head><body><a class="skip" href="#main" data-local="main">Lewati ke konten</a><div class="preview-label"><strong>Preview internal V0.12</strong> · Belum menerima transaksi</div><header class="top"><div class="wrap nav"><a class="brand" href="./index.html" aria-label="NDC Career Academy Home"><span class="monogram">NDC</span><span class="brand-name">Career Academy<small>LEARN. PREPARE. SUCCEED.</small></span></a><button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button><nav class="navlinks" id="navlinks" aria-label="Navigasi utama"><a data-nav="home" href="./index.html">Home</a><a data-nav="about" href="./about.html">Tentang Kami</a><div class="dropdown" id="productDropdown"><button type="button" id="productToggle" class="dropdown-toggle active" data-nav="products" aria-expanded="false" aria-controls="productPanel">Produk <span class="caret" aria-hidden="true"></span></button><div class="dropdown-panel" id="productPanel"><a data-nav="ebook" href="./ebook.html">E-Book NDC Learning<span>Buku digital interaktif</span></a><a href="./library.html">NDC Digital Library<span>Katalog dan pembaca interaktif</span></a><a href="./my-library.html">My Library<span>Koleksi dan riwayat baca</span></a><a data-nav="interview" class="active" aria-current="page" href="./interview.html">NDC Interview Practice<span>Latihan wawancara berbasis AI</span></a><a data-nav="ai-consultant" href="./ai-consultant.html">NDC AI Engineer &amp; Consultant<span>Virtual Specialist Network</span></a></div></div><a data-nav="contact" href="./contact.html">Kontak Kami</a></nav><a class="btn primary nav-cta" href="./ebook.html">Mulai belajar →</a></div></header><main id="main" class="interview011" tabindex="-1">
+<section class="iv011-hero">
+ <div class="wrap iv011-hero-grid">
+  <div><div class="crumb"><a href="./index.html">Home</a> / NDC Interview Practice</div><div class="eyebrow">Career Preparation</div><h1>NDC Interview<br><em>Practice.</em></h1><p class="lead">Persiapkan diri sebelum wawancara sungguhan. Latih cara berpikir, menjawab, dan menyampaikan pengalaman secara profesional.</p><a class="btn primary" href="#practice-room" data-local="practice-room">Mulai latihan contoh <span aria-hidden="true">↗</span></a></div>
+  <figure class="iv011-hero-figure"><img src="./product-interview.jpg" alt="Ilustrasi ruang wawancara virtual dengan pewawancara pria" width="724" height="724" fetchpriority="high"><figcaption>Ilustrasi ruang latihan virtual</figcaption></figure>
+ </div>
+</section>
+<section class="section light iv011-room" id="practice-room">
+ <div class="wrap">
+  <div class="iv011-heading"><div><div class="eyebrow">Interview Studio</div><h2 class="section-title">Ruang latihan wawancara.</h2></div><p class="iv011-preview-note">Simulasi internal · Pertanyaan lokal<br>OpenAI, kamera dan mikrofon belum terhubung.</p></div>
+  <div class="iv011-studio">
+   <aside class="iv011-sidebar">
+    <div class="iv011-host"><img src="./product-interview.jpg" alt="Ilustrasi pewawancara virtual dalam ruang interview" loading="lazy"><div><strong>NDC Virtual Interviewer</strong><span>Avatar konseptual · tidak live</span></div></div>
+    <div class="iv011-session"><div><span>Jenis latihan</span><strong id="ivTypeDisplay">HR Interview</strong></div><div><span>Profesi</span><strong id="ivRoleDisplay">Umum</strong></div><div><span>Pengalaman</span><strong id="ivLevelDisplay">Fresh graduate</strong></div><div><span>Status</span><strong id="ivStateDisplay">Belum dimulai</strong></div></div>
+    <div class="iv011-session-guide"><strong>Persiapan Anda</strong><p>Jawab dengan relevan, spesifik, dan jujur. Gunakan contoh pengalaman nyata atau pengalaman akademik.</p></div>
+   </aside>
+   <div class="iv011-panel">
+    <section id="ivSetup" aria-labelledby="ivSetupTitle">
+      <h3 id="ivSetupTitle">Siapkan sesi latihan</h3><p class="iv011-muted">Pilih jenis wawancara, profesi, dan pengalaman. Sesi terdiri dari lima pertanyaan contoh.</p>
+      <form id="ivSetupForm">
+       <fieldset class="iv011-type"><legend class="form-label">Jenis interview</legend><label><input type="radio" name="ivType" value="hr" checked><span><strong>HR Interview</strong><small>Motivasi · komunikasi · perilaku</small></span></label><label><input type="radio" name="ivType" value="technical"><span><strong>Technical / User</strong><small>Kompetensi · studi kasus profesi</small></span></label></fieldset>
+       <div class="iv011-fields"><label class="form-label">Profesi<select class="form-field" id="practiceRole">
+       <option value="general">Umum</option><option value="engineering">Engineering</option><option value="laboratory">Laboratory &amp; Quality</option><option value="hsse">HSSE</option><option value="admin">Administrasi &amp; HR</option><option value="business">Business &amp; Operations</option><option value="finance">Finance &amp; Accounting</option><option value="it">IT &amp; Data</option>
+       </select></label><label class="form-label">Tingkat pengalaman<select class="form-field" id="practiceLevel"><option value="fresh">Fresh graduate</option><option value="early">Junior / early career</option><option value="experienced">Profesional berpengalaman</option></select></label></div>
+       <button type="submit" class="btn primary">Mulai sesi latihan <span aria-hidden="true">→</span></button>
+       <p class="iv011-privacy">Jawaban hanya disimpan sementara di halaman ini. Jangan memasukkan informasi pribadi atau rahasia perusahaan.</p>
+      </form>
+    </section>
+    <section id="ivPractice" hidden aria-labelledby="ivQuestionTitle">
+      <div class="iv011-progress-label"><span id="ivProgressLabel" aria-live="polite">Pertanyaan 1 dari 5</span><span id="ivAnswered">0 / 5 dijawab</span></div>
+      <progress class="iv011-progress" id="ivProgress" value="0" max="5" aria-label="Jumlah pertanyaan dijawab"></progress>
+      <div class="iv011-question"><div class="eyebrow" id="ivQuestionTopic">Motivasi</div><h3 id="ivQuestionTitle" tabindex="-1"></h3><p id="ivQuestionHint"></p></div>
+      <label class="form-label" for="practiceAnswer">Jawaban latihan</label>
+      <textarea class="form-field iv011-answer" id="practiceAnswer" placeholder="Susun jawaban Anda di sini…"></textarea>
+      <div class="iv011-answer-meta"><span id="ivWordCount">0 kata</span><span>Jawab dengan konteks dan bukti yang relevan.</span></div>
+      <div class="iv011-actions"><button type="button" id="ivPrev" class="btn secondary">← Sebelumnya</button><button type="button" id="ivReview" class="btn secondary">Tinjau mandiri</button><button type="button" id="ivNext" class="btn primary">Berikutnya →</button></div>
+      <div id="ivFeedback" class="iv011-feedback" hidden aria-live="polite"><h4>Pemeriksaan mandiri</h4><p id="ivFeedbackText"></p><div class="iv011-checks" id="ivChecks"><label><input type="checkbox" data-check="relevant"> Jawaban relevan dengan pertanyaan.</label><label><input type="checkbox" data-check="example"> Ada contoh atau bukti yang konkret.</label><label><input type="checkbox" data-check="clear"> Jawaban tersusun jelas dan proporsional.</label></div><p class="iv011-privacy">Checklist diisi oleh Anda, bukan penilaian AI.</p></div>
+      <button class="iv011-link" type="button" id="ivFinish">Akhiri dan lihat ringkasan</button>
+    </section>
+    <section id="ivSummary" hidden aria-labelledby="ivSummaryTitle">
+      <div class="eyebrow">Ringkasan sesi</div><h3 id="ivSummaryTitle" tabindex="-1">Latihan selesai.</h3><p class="iv011-muted">Tinjau jawaban Anda sebagai bahan persiapan. Hasil ini bukan penilaian kompetensi atau prediksi kelulusan.</p>
+      <div class="iv011-summary-stats"><div><strong id="ivSummaryAnswers">0/5</strong><span>Pertanyaan dijawab</span></div><div><strong id="ivSummaryChecklist">0/15</strong><span>Checklist mandiri ditandai</span></div></div>
+      <div id="ivSummaryList" class="iv011-summary-list"></div><button type="button" class="btn primary" id="ivRestart">Mulai sesi baru</button><p class="iv011-privacy">Sesi baru akan menghapus jawaban latihan sebelumnya.</p>
+    </section>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="section dark iv011-method"><div class="wrap"><div class="eyebrow">Latihan terstruktur</div><h2 class="section-title">Bangun jawaban yang meyakinkan.</h2><div class="iv011-star"><div><span>S</span><h3>Situation</h3><p>Jelaskan konteks secara singkat.</p></div><div><span>T</span><h3>Task</h3><p>Uraikan tanggung jawab Anda.</p></div><div><span>A</span><h3>Action</h3><p>Jelaskan tindakan yang dilakukan.</p></div><div><span>R</span><h3>Result</h3><p>Jelaskan hasil atau pelajaran.</p></div></div></div></section>
+</main><footer class="site-footer"><div class="wrap"><div class="footer-top"><div><a class="brand" href="./index.html" aria-label="NDC Career Academy Home"><span class="monogram">NDC</span><span class="brand-name">Career Academy<small>LEARN. PREPARE. SUCCEED.</small></span></a><p>Platform pembelajaran dan pengembangan karier berbasis teknologi AI.</p></div><div><strong>Produk</strong><div class="footer-links"><a data-nav="ebook" href="./ebook.html">E-Book NDC Learning</a><a href="./library.html">NDC Digital Library</a><a href="./my-library.html">My Library</a><a data-nav="interview" href="./interview.html">NDC Interview Practice</a><a data-nav="ai-consultant" href="./ai-consultant.html">NDC AI Engineer &amp; Consultant</a></div></div><div><strong>NDC Career Academy</strong><div class="footer-links"><a data-nav="home" href="./index.html">Home</a><a data-nav="about" href="./about.html">Tentang Kami</a><a data-nav="contact" href="./contact.html">Kontak Kami</a></div></div></div><div class="footer-bottom"><span>© 2027 NDC Career Academy</span><span>Preview internal · NCA 03.3 V0.12</span></div></div></footer><script src="./app.js" defer></script></body></html>
